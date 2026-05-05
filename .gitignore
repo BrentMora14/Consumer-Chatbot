@@ -1,0 +1,5 @@
+.env
+data/insights.db
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
